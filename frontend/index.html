@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>☁️ Cloud File Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>☁️ Cloud File Management System</h1>
+
+    <!-- Login Token Section -->
+    <div class="token-box">
+      <input type="text" id="token" placeholder="Enter JWT Token (from login)" />
+    </div>
+
+    <!-- Upload Section -->
+    <div class="upload-box">
+      <input type="file" id="fileInput" />
+      <button id="uploadBtn">Upload File</button>
+    </div>
+
+    <!-- File List -->
+    <h2>📜 Uploaded Files</h2>
+    <ul id="fileList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
